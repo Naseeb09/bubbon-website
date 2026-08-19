@@ -12,7 +12,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="relative min-h-screen flex flex-col justify-between bg-[#fbfbf9] text-[#2c303f] overflow-hidden select-none">
+    <div className="relative min-h-screen flex flex-col justify-between bg-[#fbfbf9] text-[#2c303f] overflow-hidden select-none font-sans">
       
       {/* Background soft spectrum gradient */}
       <div className="absolute inset-0 z-0 pointer-events-none">
@@ -24,16 +24,16 @@ export default function Home() {
       {/* Abstract blurred background images */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
         <div className="absolute top-[12%] left-[8%] w-[160px] h-[210px] md:w-[220px] md:h-[290px] rounded-[40px] overflow-hidden opacity-[0.25] rotate-[-8deg] blur-[18px]">
-          <Image src={outfits[0]} alt="Garment hint" fill className="object-cover" />
+          <Image src={outfits[0]} alt="Garment hint" fill className="object-contain" />
         </div>
         <div className="absolute bottom-[10%] left-[12%] w-[150px] h-[190px] md:w-[200px] md:h-[260px] rounded-[40px] overflow-hidden opacity-[0.22] rotate-[12deg] blur-[16px]">
-          <Image src={outfits[1]} alt="Garment hint" fill className="object-cover" />
+          <Image src={outfits[1]} alt="Garment hint" fill className="object-contain" />
         </div>
         <div className="absolute top-[15%] right-[6%] w-[170px] h-[220px] md:w-[230px] md:h-[300px] rounded-[40px] overflow-hidden opacity-[0.28] rotate-[6deg] blur-[22px]">
-          <Image src={outfits[2]} alt="Garment hint" fill className="object-cover" />
+          <Image src={outfits[2]} alt="Garment hint" fill className="object-contain" />
         </div>
         <div className="absolute bottom-[15%] right-[10%] w-[160px] h-[210px] md:w-[210px] md:h-[280px] rounded-[40px] overflow-hidden opacity-[0.25] rotate-[-10deg] blur-[18px]">
-          <Image src={outfits[3]} alt="Garment hint" fill className="object-cover" />
+          <Image src={outfits[3]} alt="Garment hint" fill className="object-contain" />
         </div>
       </div>
 
@@ -44,7 +44,7 @@ export default function Home() {
           <div className="relative w-12 h-12 flex items-center justify-center">
             <Image
               src="/Logo/Logo.png"
-              alt="Bubbon Logo"
+              alt="Bubboon Logo"
               width={48}
               height={48}
               className="object-contain"
@@ -53,7 +53,7 @@ export default function Home() {
           </div>
           <div className="flex flex-col">
             <span className="font-serif text-xl md:text-2xl font-extrabold tracking-tight text-[#2d3142] leading-none">
-              Bubbon
+              Bubboon
             </span>
             <span className="block text-[9px] text-[#a0a5b5] font-bold tracking-[0.2em] uppercase mt-1">
               Hugs you can wear
@@ -91,7 +91,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="relative z-10 w-full max-w-6xl mx-auto px-8 py-10 border-t border-black/[0.03] flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px] font-bold text-[#a0a5b5] tracking-[0.2em] uppercase">
         <div className="flex items-center gap-2">
-          <span>&copy; {new Date().getFullYear()} Bubbon.</span>
+          <span>&copy; {new Date().getFullYear()} Bubboon.</span>
           <span className="text-[#a0a5b5]/30">|</span>
           <span>
             Built by{" "}

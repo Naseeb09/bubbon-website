@@ -55,7 +55,7 @@ export default function About() {
           <div className="relative w-12 h-12 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
             <Image
               src="/Logo/Logo.png"
-              alt="Bubbon Logo"
+              alt="Bubboon Logo"
               width={48}
               height={48}
               className="object-contain"
@@ -64,7 +64,7 @@ export default function About() {
           </div>
           <div className="flex flex-col">
             <span className="font-serif text-xl md:text-2xl font-extrabold tracking-tight text-[#2d3142] leading-none">
-              Bubbon
+              Bubboon
             </span>
             <span className="block text-[9px] text-[#a0a5b5] font-bold tracking-[0.2em] uppercase mt-1">
               Hugs you can wear
@@ -95,7 +95,7 @@ export default function About() {
           </div>
           
           <p className="text-sm sm:text-base text-[#7c829c] leading-relaxed font-sans font-medium">
-            Bubbon was born out of a simple promise: to make clothes that feel like a warm hug. Every garment in our upcoming collection is made from the finest, ethically sourced organic cotton, ensuring your baby&apos;s skin is treated with the utmost care.
+            Bubboon was born out of a simple promise: to make clothes that feel like a warm hug. Every garment in our upcoming collection is made from the finest, ethically sourced organic cotton, ensuring your baby&apos;s skin is treated with the utmost care.
           </p>
 
           <p className="text-sm sm:text-base text-[#7c829c] leading-relaxed font-sans font-medium">
@@ -103,16 +103,16 @@ export default function About() {
           </p>
         </div>
 
-        {/* Right Side: Clean Premium Carousel (Full size but slightly blurred images) */}
+        {/* Right Side: Clean Premium Carousel (Full size but slightly blurred images, object-contain to avoid clipping) */}
         <div className="w-full md:w-1/2 flex flex-col items-center">
-          <div className="relative w-full max-w-[340px] aspect-[3/4] bg-white rounded-[40px] p-2 border border-black/[0.03] shadow-[0_20px_50px_rgba(45,49,66,0.04)] overflow-hidden">
-            <div className="relative w-full h-full rounded-[32px] overflow-hidden bg-[#fafafa]">
+          <div className="relative w-full max-w-[340px] aspect-[4/3] bg-white rounded-[40px] p-4 border border-black/[0.03] shadow-[0_20px_50px_rgba(45,49,66,0.04)] overflow-hidden">
+            <div className="relative w-full h-full rounded-[28px] overflow-hidden bg-[#fafafa]">
               <Image
                 src={outfits[currentIndex].src}
                 alt={outfits[currentIndex].title}
                 fill
                 sizes="(max-width: 768px) 100vw, 50vw"
-                className="object-cover filter blur-[6px] scale-[1.03] transition-all duration-700 ease-in-out"
+                className="object-contain filter blur-[6px] transition-all duration-700 ease-in-out"
                 priority
               />
             </div>
@@ -154,7 +154,7 @@ export default function About() {
       {/* Footer */}
       <footer className="relative z-10 w-full max-w-6xl mx-auto px-8 py-10 border-t border-black/[0.03] flex flex-col sm:flex-row justify-between items-center gap-4 text-[10px] font-bold text-[#a0a5b5] tracking-[0.2em] uppercase">
         <div className="flex items-center gap-2">
-          <span>&copy; {new Date().getFullYear()} Bubbon.</span>
+          <span>&copy; {new Date().getFullYear()} Bubboon.</span>
           <span className="text-[#a0a5b5]/30">|</span>
           <span>
             Built by{" "}
