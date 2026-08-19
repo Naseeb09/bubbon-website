@@ -39,7 +39,7 @@ export default function Home() {
 
       {/* Header */}
       <header className="relative z-10 w-full max-w-6xl mx-auto px-8 pt-10 md:pt-14 flex justify-between items-center">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2.5">
           {/* Transparent borderless logo container */}
           <div className="relative w-12 h-12 flex items-center justify-center">
             <Image
@@ -55,15 +55,15 @@ export default function Home() {
             <span className="font-serif text-xl md:text-2xl font-extrabold tracking-tight text-[#2d3142] leading-none">
               Bubboon
             </span>
-            <span className="block text-[9px] text-[#a0a5b5] font-bold tracking-[0.2em] uppercase mt-1">
+            {/* tagline smaller proportional size */}
+            <span className="block text-[8px] text-[#a0a5b5] font-extrabold tracking-[0.16em] uppercase mt-0.5">
               Hugs you can wear
             </span>
           </div>
         </div>
 
-        <div className="text-[10px] font-bold text-[#64b5f6] tracking-[0.25em] uppercase">
-          Coming Soon
-        </div>
+        {/* Removed coming soon tag */}
+        <div />
       </header>
 
       {/* Hero Section */}

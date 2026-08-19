@@ -50,7 +50,7 @@ export default function About() {
 
       {/* Header */}
       <header className="relative z-10 w-full max-w-6xl mx-auto px-8 pt-10 md:pt-14 flex justify-between items-center">
-        <Link href="/" className="flex items-center gap-2 cursor-pointer group">
+        <Link href="/" className="flex items-center gap-2.5 cursor-pointer group">
           {/* Transparent borderless logo container */}
           <div className="relative w-12 h-12 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
             <Image
@@ -66,7 +66,8 @@ export default function About() {
             <span className="font-serif text-xl md:text-2xl font-extrabold tracking-tight text-[#2d3142] leading-none">
               Bubboon
             </span>
-            <span className="block text-[9px] text-[#a0a5b5] font-bold tracking-[0.2em] uppercase mt-1">
+            {/* tagline smaller proportional size */}
+            <span className="block text-[8px] text-[#a0a5b5] font-extrabold tracking-[0.16em] uppercase mt-0.5">
               Hugs you can wear
             </span>
           </div>
